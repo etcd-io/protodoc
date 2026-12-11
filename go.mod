@@ -2,7 +2,7 @@ module go.etcd.io/protodoc
 
 go 1.26
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require github.com/spf13/cobra v1.9.1
 
